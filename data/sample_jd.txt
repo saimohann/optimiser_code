@@ -1,0 +1,36 @@
+JOB DESCRIPTION: Senior Software Engineer
+
+COMPANY: CloudTech Solutions
+LOCATION: Remote
+
+ABOUT THE ROLE
+We are seeking an experienced Senior Software Engineer to join our growing team.
+You will design and develop scalable cloud-based applications using modern technologies.
+
+KEY RESPONSIBILITIES
+• Design and implement microservices using Python and Java
+• Develop REST APIs and manage cloud infrastructure on AWS
+• Write clean, maintainable code following best practices
+• Collaborate with cross-functional teams in agile environment
+• Optimize database performance and implement caching strategies
+• Conduct code reviews and mentor junior developers
+• Deploy applications using Docker and Kubernetes
+
+REQUIRED SKILLS
+• 5+ years of software development experience
+• Strong proficiency in Python and Java
+• Experience with AWS cloud services
+• Knowledge of Docker and containerization
+• SQL and database design expertise
+• Git version control
+• REST API development
+• Agile methodology experience
+
+NICE TO HAVE
+• Machine learning experience
+• Kubernetes orchestration
+• CI/CD pipeline experience
+• MongoDB or NoSQL databases
+
+EDUCATION
+Bachelor's degree in Computer Science or related field

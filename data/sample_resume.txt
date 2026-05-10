@@ -1,0 +1,34 @@
+JOHN SMITH
+john.smith@email.com | (555) 123-4567 | LinkedIn.com/in/johnsmith
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 5+ years in full-stack development. 
+Proficient in Python, Java, and cloud technologies. 
+Proven track record of delivering scalable applications.
+
+EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 - Present
+• Developed REST APIs using Python and Django framework
+• Designed and implemented microservices architecture on AWS
+• Led team of 4 engineers in agile development environment
+• Optimized database queries reducing query time by 40%
+• Implemented CI/CD pipelines using Jenkins and Docker
+
+Software Engineer | StartupXYZ | 2019 - 2021
+• Built full-stack web applications using React and Node.js
+• Implemented machine learning models for predictive analytics
+• Managed relational databases (PostgreSQL, MySQL)
+• Collaborated with product team on feature specifications
+
+SKILLS
+Languages: Python, Java, JavaScript, SQL
+Frameworks: Django, Spring Boot, React, Node.js
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud: AWS (EC2, S3, Lambda), Google Cloud
+Tools: Git, Docker, Kubernetes, Jenkins, Jira
+Agile: Scrum, Kanban
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology, 2019
